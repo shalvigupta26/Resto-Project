@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Resto-Project
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -36,3 +37,6 @@ npm run dev
 ```sh
 npm run build
 ```
+=======
+# Resto-Project
+>>>>>>> cfaaf944b8e0d1cdc09920923a7d9b32c93b81bb
